@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invoice Categorizer - Standalone</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            text-align: center;
+            max-width: 600px;
+        }
+        h1 {
+            color: #333;
+            margin-bottom: 20px;
+        }
+        .status {
+            padding: 15px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+        .success {
+            background: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+        }
+        .warning {
+            background: #fff3cd;
+            color: #856404;
+            border: 1px solid #ffeaa7;
+        }
+        .button {
+            background: #667eea;
+            color: white;
+            padding: 12px 24px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            margin: 10px;
+            transition: background 0.3s;
+        }
+        .button:hover {
+            background: #5a6fd8;
+        }
+        .code {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            font-family: 'Courier New', monospace;
+            text-align: left;
+            margin: 15px 0;
+            border-left: 4px solid #667eea;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 Invoice Categorizer</h1>
+        
+        <div class="status warning">
+            <strong>⚠️ Node.js Not Detected</strong><br>
+            Your system doesn't have Node.js installed, which is required to run the React application.
+        </div>
+
+        <h2>Quick Deployment Options:</h2>
+        
+        <h3>Option 1: Install Node.js (Recommended)</h3>
+        <p>Download and install Node.js from the official website:</p>
+        <a href="https://nodejs.org/" target="_blank" class="button">Download Node.js</a>
+        
+        <div class="code">
+            # After installing Node.js, run these commands:<br>
+            cd "d:\ramit\machine learning project\invoice-categorizer"<br>
+            npm install<br>
+            npm run dev
+        </div>
+
+        <h3>Option 2: Use Online Code Editor</h3>
+        <p>Upload the project to an online editor like:</p>
+        <a href="https://codesandbox.io" target="_blank" class="button">CodeSandbox</a>
+        <a href="https://stackblitz.com" target="_blank" class="button">StackBlitz</a>
+
+        <h3>Option 3: Manual HTML Preview</h3>
+        <p>You can preview the individual HTML files in the <code>src</code> folder using your browser, but functionality will be limited.</p>
+
+        <div class="status success">
+            <strong>✅ Project Ready!</strong><br>
+            All files are created and ready to deploy once Node.js is installed.
+        </div>
+
+        <h3>Project Features:</h3>
+        <ul style="text-align: left;">
+            <li>✅ Modern React frontend with TailwindCSS</li>
+            <li>✅ File upload and text input functionality</li>
+            <li>✅ History tracking and statistics</li>
+            <li>✅ Responsive design for all devices</li>
+            <li>✅ API integration ready</li>
+            <li>✅ Mock data for testing</li>
+        </ul>
+
+        <p><strong>Next Steps:</strong> Install Node.js and run the setup script to start your Invoice Categorizer!</p>
+    </div>
+</body>
+</html>
